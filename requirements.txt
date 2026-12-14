@@ -1,0 +1,11 @@
+# Tested with Python 3.12 (TensorFlow 2.18 supports Python 3.9-3.12)
+# For GPU training on Linux/WSL2, install "tensorflow[and-cuda]==2.18.0" instead of tensorflow.
+tensorflow==2.18.0
+keras==3.16.0
+tensorflow-datasets==4.9.10
+# tensorflow-metadata>=1.17 needs protobuf 6, which TensorFlow 2.18 does not allow
+tensorflow-metadata==1.16.1
+importlib_resources==7.1.0
+numpy==2.0.2
+matplotlib==3.11.2
+notebook==7.5.0
